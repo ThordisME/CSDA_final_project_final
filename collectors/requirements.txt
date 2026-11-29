@@ -1,0 +1,2 @@
+# Both scrapers and the a_run_scrapers.py use only the Python standard library.
+# Python 3.9+ required.
