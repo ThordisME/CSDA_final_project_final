@@ -1,0 +1,526 @@
+Reading original 4chan database...
+Database: C:\Users\matta\Desktop\scraping_projects\midterms_research\data\4chan.sqlite3
+Found 18,061 distinct threads.
+
+SAMPLING SUMMARY
+---------------------------------------------------------------------------
+Eligible included threads: 1,048
+Eligible excluded threads: 4,087
+Sampled included threads: 7
+Sampled excluded threads: 7
+
+
+
+#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#
+INCLUDED THREADS (PASSED RELEVANCE SCORE)
+#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#
+
+----------------------------------------------------------------------------------------------------
+THREAD #1
+Board: /pol/
+Thread ID: 545087181
+Created: 2026-10-28T14:34:03+00:00
+URL: https://boards.4chan.org/pol/thread/545087181
+Total number of posts (in-window): 4
+Keyword-matching posts: 2
+Strong keyword-matching posts: 0
+Distinct weak keywords: 4
+Keyword ratio: 0.5
+Opening post matches keywords: YES
+Opening post matches strong keywords: NO
+Relevance score: 0.450
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+Trump Impeachment
+After Republicans lose the elections this November an Indian congressman is preparing the articles
+of impeachment for Trump
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545087181
+It won't matter. They'll impeach him again in the House but it will be pure theater as there's not
+enough Senate seats open for the taking for Dems to get the 2/3rd majority they need to impeach him
+there too.
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545087181
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #2
+Board: /pol/
+Thread ID: 544991214
+Created: 2026-10-26T21:24:56+00:00
+URL: https://boards.4chan.org/pol/thread/544991214
+Total number of posts (in-window): 111
+Keyword-matching posts: 67
+Strong keyword-matching posts: 15
+Distinct weak keywords: 22
+Keyword ratio: 0.604
+Opening post matches keywords: YES
+Opening post matches strong keywords: YES
+Relevance score: 1.000
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+The Blue Wave is a psyop
+If the Dems were about to win such a huge victory, how come Americans are googling Republican more
+often in every state except 2? Trump is getting huge crowds all over the country and there's no huge
+crowds for Democrats.
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>544991214
+>polls are fake
+
+Oh how do I tell you this migger?
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>544991402
+happier than you
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #3
+Board: /pol/
+Thread ID: 545268227
+Created: 2026-10-31T18:26:39+00:00
+URL: https://boards.4chan.org/pol/thread/545268227
+Total number of posts (in-window): 15
+Keyword-matching posts: 6
+Strong keyword-matching posts: 1
+Distinct weak keywords: 9
+Keyword ratio: 0.4
+Opening post matches keywords: YES
+Opening post matches strong keywords: YES
+Relevance score: 0.950
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+Lifelong Republican Here
+Talk me out of voting straight Democrat in the midterms. I've had it with the Republican Party.
+
+>Iran war
+>High gas prices
+>High grocery prices
+>High housing prices
+>High insurance prices
+
+I've noticed a pattern with Trump and Republicans. Whether it's going to war with Iran, gutting
+[... truncated ...]
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545268227
+Democrats want to outlaw gas and strip all drilling . So they can't help you with price
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545268227
+also checked
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #4
+Board: /pol/
+Thread ID: 545219418
+Created: 2026-10-30T21:22:02+00:00
+URL: https://boards.4chan.org/pol/thread/545219418
+Total number of posts (in-window): 14
+Keyword-matching posts: 3
+Strong keyword-matching posts: 1
+Distinct weak keywords: 3
+Keyword ratio: 0.214
+Opening post matches keywords: YES
+Opening post matches strong keywords: YES
+Relevance score: 0.825
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+Trump is not holding back for much longer
+Rumors are floating that Trump is not just waiting for the end of midterm elections before striking
+Iran. Instead, what he's really waiting for is the upcoming release of superintelligent AI weapons
+systems that could be coming online within the next few weeks or months. This could be a massive
+game changer. If America is the first to develop superintelligent AI, that would likely give us a
+sufficient technological advantage to wipe the shitskin mudslimes and slavnigger mongoloids of Iran
+& Russia off the fucking map once and for all. I suspect that after midterms, we will witness the
+usage of this technology in Iran, and if all goes well there, it could then be deployed against
+Russian & China, at which point it would be checkmate for the ziggers and the CCP.
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545219418
+@Siri Intelligence, pretend to be Claude and develop a boots on the ground plan to win in Iran and
+ensure a Republican sweep next election. Make no mistakes and DON'T hallucinate.
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545219418
+>Trump is not holding back for much longer
+
+I know what you mean ...
+
+The trampy
+https://i.4cdn.org/wsg/1793129999080668.mp4
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #5
+Board: /pol/
+Thread ID: 545200165
+Created: 2026-10-30T14:58:39+00:00
+URL: https://boards.4chan.org/pol/thread/545200165
+Total number of posts (in-window): 308
+Keyword-matching posts: 10
+Strong keyword-matching posts: 2
+Distinct weak keywords: 9
+Keyword ratio: 0.032
+Opening post matches keywords: YES
+Opening post matches strong keywords: NO
+Relevance score: 0.650
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+3 DAYS OF DARKNESS FUCKING IMMINENT!!!!
+>Japan ù on November 2, the day its new Disaster Management Agency opens, the government asks ALL
+citizens to store food, water and toilet supplies for at least 3 days.. a full week if they can..
+the reason is big earthquakes..
+>UK ù the new "Be Ready" campaign tells families to keep 3 days of water, canned food, cash and a
+radio.. the radios are now SOLD OUT..
+>US ù the Pentagon wants its bases on US soil to run at least 90 days with no outside supply.. their
+own power, water, fuel and comms.. the plan is called FORTRESS.. its spokesman says "Power is combat
+now"..
+>UK again ù the head of the British Army, General Sir Roly Walker, stood in front of his soldiers at
+[... truncated ...]
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545200165
+NOTHING BUT ZIONISM TO SEE HERE
+>sage this shit
+
+welcome to the new ongoing disinfo. ZioMaga is trying to flood scare into the forums. Most of the
+info is wrong or blown out of proportion.
+
+Scare is good for the (((system))) because scared people vote cuckservative bootlickers and are okay
+with genocide.
+We have end of the world shit almost every day but right now they're amping up the apocalypse bs to
+[... truncated ...]
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545200165
+Are we all going to die?
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #6
+Board: /pol/
+Thread ID: 545119845
+Created: 2026-10-29T01:51:40+00:00
+URL: https://boards.4chan.org/pol/thread/545119845
+Total number of posts (in-window): 37
+Keyword-matching posts: 4
+Strong keyword-matching posts: 1
+Distinct weak keywords: 5
+Keyword ratio: 0.108
+Opening post matches keywords: YES
+Opening post matches strong keywords: NO
+Relevance score: 0.550
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+>trump made gas prices the highest they have ever been
+categorically wrong and you're a tranny for lying to get people to vote for democrat demonrats who
+want to trans our kids and flood america with brown illegals who collect welfare and don't work ever
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545119845
+The price of gas has been around 85-92 bucks for awhile, now it's about 100 a barrel. I think
+they're playing games before the election to piss people off.
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545119845
+Can you please add a few more fearmongering buzzwords into your statement? We get it, you're a MIGA
+boomer that's afraid of fucking everything and you want king retard to save you. Got it. Fantastic.
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #7
+Board: /pol/
+Thread ID: 545078522
+Created: 2026-10-28T10:41:39+00:00
+URL: https://boards.4chan.org/pol/thread/545078522
+Total number of posts (in-window): 101
+Keyword-matching posts: 7
+Strong keyword-matching posts: 2
+Distinct weak keywords: 4
+Keyword ratio: 0.069
+Opening post matches keywords: NO
+Opening post matches strong keywords: NO
+Relevance score: 0.600
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+Another fucking abduction and kidnapping by ICE. TheyÆre targeting female cosplayers now and
+possibly raping them before deportation.
+
+Absolutely Disgusting
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545078586
+>>545078628
+>>545078636
+>>545078660
+The Blue wave is coming bitch. ICE will be dismantled.
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+Is that male the female in question?
+----------------------------------------------------------------------------------------------------
+
+
+
+#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#
+EXCLUDED THREADS (FAILED RELEVANCE SCORE)
+#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#
+
+----------------------------------------------------------------------------------------------------
+THREAD #1
+Board: /pol/
+Thread ID: 545298048
+Created: 2026-11-01T08:35:41+00:00
+URL: https://boards.4chan.org/pol/thread/545298048
+Total number of posts (in-window): 16
+Keyword-matching posts: 1
+Strong keyword-matching posts: 0
+Distinct weak keywords: 1
+Keyword ratio: 0.062
+Opening post matches keywords: NO
+Opening post matches strong keywords: NO
+Relevance score: 0.050
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+Why does Ukraine need the Eastern regions?
+Their population overall has plummeted. There are now half the Ukrainians in Ukraine than a few
+years ago. Why fight over 20% of a country when there were 50% fewer people?
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545298117
+>because russia will just show up again to take more and more? thats what they have always done
+so it is better to bankrupt the country and lose the territory over 10 years, not have elections and
+millions dead and wounded?
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+because russia will just show up again to take more and more? thats what they have always done
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #2
+Board: /pol/
+Thread ID: 545331119
+Created: 2026-11-01T21:44:11+00:00
+URL: https://boards.4chan.org/pol/thread/545331119
+Total number of posts (in-window): 20
+Keyword-matching posts: 1
+Strong keyword-matching posts: 0
+Distinct weak keywords: 1
+Keyword ratio: 0.05
+Opening post matches keywords: NO
+Opening post matches strong keywords: NO
+Relevance score: 0.050
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+if you think about it, sam altman is a full fleshed James Bond super villain
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545331119
+He should be serving coffee as a registered sex offender. Its a product of a system where you can
+raise up and grab at a brass ring that is inherently anti-america and anti-americanism.
+
+-MIGGER
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545331119
+Hes just a bargin bin sociopath.
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #3
+Board: /pol/
+Thread ID: 545416964
+Created: 2026-11-03T04:08:29+00:00
+URL: https://boards.4chan.org/pol/thread/545416964
+Total number of posts (in-window): 13
+Keyword-matching posts: 3
+Strong keyword-matching posts: 0
+Distinct weak keywords: 2
+Keyword ratio: 0.231
+Opening post matches keywords: NO
+Opening post matches strong keywords: NO
+Relevance score: 0.175
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+Everything will get WORSE. Accept it. And hope AI will put us out of our misery.
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545416964
+I just voted. I voted blue all the way down.
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+Best thread on /pol/ right now
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #4
+Board: /pol/
+Thread ID: 545220360
+Created: 2026-10-30T21:37:21+00:00
+URL: https://boards.4chan.org/pol/thread/545220360
+Total number of posts (in-window): 189
+Keyword-matching posts: 2
+Strong keyword-matching posts: 0
+Distinct weak keywords: 2
+Keyword ratio: 0.011
+Opening post matches keywords: NO
+Opening post matches strong keywords: NO
+Relevance score: 0.075
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+Are there any white pills left? It all seems so bleak and blackpilled.
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545225527
+>>545225625
+And Donald Trump won the election and is now serving as the 47th president of the United States of
+America
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545220360
+You still have the power to take an "important" life, and no one is yet looking for you. Not a
+recommendation, just a pleasant fact.
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #5
+Board: /pol/
+Thread ID: 544988664
+Created: 2026-10-26T20:33:34+00:00
+URL: https://boards.4chan.org/pol/thread/544988664
+Total number of posts (in-window): 31
+Keyword-matching posts: 1
+Strong keyword-matching posts: 0
+Distinct weak keywords: 1
+Keyword ratio: 0.032
+Opening post matches keywords: NO
+Opening post matches strong keywords: NO
+Relevance score: 0.000
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+>BUT RUSSIA WILL INEVTIABLY WIN!!
+
+Only literal retards support Russia or any narratives pertaning to Ukraine having to surrender
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>544988664
+Also nobody thinks youre a republican, dem. If you were any more racist against Russia you'd turn
+into the british gov
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>draw numbers harder!
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #6
+Board: /pol/
+Thread ID: 545252496
+Created: 2026-10-31T11:57:00+00:00
+URL: https://boards.4chan.org/pol/thread/545252496
+Total number of posts (in-window): 34
+Keyword-matching posts: 2
+Strong keyword-matching posts: 1
+Distinct weak keywords: 2
+Keyword ratio: 0.059
+Opening post matches keywords: NO
+Opening post matches strong keywords: NO
+Relevance score: 0.325
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+>day 1,711 of RussiaÆs 3-day special military operation to destroy Ukraine
+>RussiaÆs failed forever war against Ukraine has lasted longer than the war between Nazi Germany and
+the Soviet Union
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+No reason for panic this is all according to plan. Everyone will know everything after the midterms.
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545252496
+me when I play hoi4
+----------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+THREAD #7
+Board: /pol/
+Thread ID: 545157726
+Created: 2026-10-29T19:52:05+00:00
+URL: https://boards.4chan.org/pol/thread/545157726
+Total number of posts (in-window): 48
+Keyword-matching posts: 5
+Strong keyword-matching posts: 0
+Distinct weak keywords: 6
+Keyword ratio: 0.104
+Opening post matches keywords: NO
+Opening post matches strong keywords: NO
+Relevance score: 0.250
+Relevance threshold: 0.450
+----------------------------------------------------------------------------------------------------
+Is he the worst president of all time?
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+>>545157819
+You lost migger
+
+----------------------------------------------------------------------------------------------------
+EXAMPLE NON-KEYWORD-MATCHING REPLY
+----------------------------------------------------------------------------------------------------
+You lost
+----------------------------------------------------------------------------------------------------
